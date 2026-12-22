@@ -1,0 +1,48 @@
+{
+  "base": [
+    {
+      "building": "A",
+      "wet_m2": 25,
+      "unknown_m2": 0,
+      "max_m": 0.2,
+      "mean_known_m": 0.05
+    },
+    {
+      "building": "B",
+      "wet_m2": 144,
+      "unknown_m2": 0,
+      "max_m": 0.4,
+      "mean_known_m": 0.3
+    },
+    {
+      "building": "C",
+      "wet_m2": 0,
+      "unknown_m2": 100,
+      "max_m": null,
+      "mean_known_m": null
+    }
+  ],
+  "high": [
+    {
+      "building": "A",
+      "wet_m2": 75,
+      "unknown_m2": 0,
+      "max_m": 0.6,
+      "mean_known_m": 0.255
+    },
+    {
+      "building": "B",
+      "wet_m2": 144,
+      "unknown_m2": 0,
+      "max_m": 0.9,
+      "mean_known_m": 0.75
+    },
+    {
+      "building": "C",
+      "wet_m2": 0,
+      "unknown_m2": 100,
+      "max_m": null,
+      "mean_known_m": null
+    }
+  ]
+}
